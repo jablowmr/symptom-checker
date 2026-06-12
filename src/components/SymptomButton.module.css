@@ -1,0 +1,30 @@
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--c-text-2);
+  background: var(--c-surface);
+  border: 1px solid var(--c-border-md);
+  border-radius: var(--radius-md);
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+  cursor: pointer;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.btn i { font-size: 1rem; flex-shrink: 0; }
+
+.btn:hover {
+  border-color: var(--c-brand-mid);
+  color: var(--c-brand);
+  background: var(--c-brand-light);
+}
+
+.btn.active {
+  background: var(--c-brand-light);
+  border-color: var(--c-brand);
+  color: var(--c-brand);
+}

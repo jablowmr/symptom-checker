@@ -1,0 +1,111 @@
+.page { max-width: 720px; margin: 0 auto; }
+
+.hero {
+  text-align: center;
+  padding: 3rem 0 2.5rem;
+}
+
+.heroEyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--c-brand);
+  background: var(--c-brand-light);
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 1.25rem;
+  letter-spacing: 0.01em;
+}
+
+.heroTitle {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--c-text-1);
+  margin-bottom: 1rem;
+}
+
+.heroSub {
+  font-size: 1.0625rem;
+  color: var(--c-text-2);
+  max-width: 540px;
+  margin: 0 auto 2rem;
+  line-height: 1.7;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--c-brand);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 12px 28px;
+  border-radius: var(--radius-xl);
+  text-decoration: none;
+  transition: opacity 0.15s, transform 0.15s;
+  box-shadow: var(--shadow-md);
+}
+
+.cta:hover { opacity: 0.88; transform: translateY(-1px); text-decoration: none; }
+.cta i { font-size: 1.1rem; }
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 2rem;
+}
+
+.feature {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.featureIcon {
+  width: 40px;
+  height: 40px;
+  background: var(--c-brand-light);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+
+.featureIcon i { font-size: 1.25rem; color: var(--c-brand); }
+
+.featureTitle {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  color: var(--c-text-1);
+}
+
+.featureDesc {
+  font-size: 0.8125rem;
+  color: var(--c-text-2);
+  line-height: 1.55;
+}
+
+.disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--c-amber-bg);
+  border: 1px solid var(--c-amber-border);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  color: var(--c-amber-text);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.disclaimer i { font-size: 1rem; flex-shrink: 0; margin-top: 1px; }
